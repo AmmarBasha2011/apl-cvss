@@ -1,20 +1,20 @@
 {
-  "name": "cvss",
-  "package": "cvss",
-  "version": "1.0.0",
-  "title": "مكتبة cvss — مكتبة cvss للغة APL للغة APL",
-  "description": "مكتبة cvss للغة APL. كلمات عربية للغة APL تلف حزمة cvss.",
-  "entry": "cvss_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cvss"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cvss"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cvss"
+ "name": "cvss",
+ "package": "cvss",
+ "version": "1.0.0",
+ "title": "مكتبة cvss للغة APL",
+ "description": "مكتبة cvss للغة APL. كلمات عربية للغة APL تلف حزمة cvss.",
+ "entry": "cvss_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cvss"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cvss"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cvss"
 }
